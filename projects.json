@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Resturant",
+    "description": "HTML, CSS responsive website",
+    "image": "Screenshot 2026-02-19 002041.png",
+    "github": "https://github.com/Nagwazki/Resturant",
+    "demo": "https://nagwazki.github.io/Resturant/",
+    "tech": ["HTML", "CSS"]
+  },
+
+  {
+    "title": "Axora",
+    "description": "Purtfulio to company Axora",
+    "image": "Screenshot 2026-04-10 151426.png",
+    "github": "https://github.com/Nagwazki/Axora423",
+    "demo": "https://nagwazki.github.io/Axora423/",
+    "tech": ["React", "Tailwind", "Firebase"]
+  }
+]
